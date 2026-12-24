@@ -1,3 +1,12 @@
+// Embervale — The Lantern Road, entered in make.fun's "Make the best open world game"
+// bounty (best-open-world-game-20261224-0000). The game under game/ is an original
+// open-world adventure: a 4200x3200 valley with a village, forest shrine, windmill,
+// river bridges, a harbor lighthouse, desert oasis and a snowy summit, crossed on
+// foot, by cart and by boat along a six-quest story, with a minimap, a full map and
+// a gold quest route. This entrypoint hands game/ and screenshots/ in as-is and
+// writes the dossier with the vendored make.fun library; it adds no build step and
+// the game itself makes no network request.
+//
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
